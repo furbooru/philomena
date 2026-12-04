@@ -16,7 +16,7 @@ td.table--communication-list__options {
 }
 
 .communication__body {
-  overflow: hidden;
+  min-width: 0;
 }
 
 .communication__body--hidden {
